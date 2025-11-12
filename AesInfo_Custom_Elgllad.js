@@ -1,9 +1,4 @@
 /*
-frida_hook.js
-Usage:
-  # attach to running app:
-  frida -U -n com.qoodz.pos -l frida_hook.js
-
 
 Notes:
 - Requires Frida on device and host.
@@ -271,3 +266,4 @@ nativeSymbols.forEach(function (sym) {
 });
 
 console.log('[*] Script loaded. Monitor the output for keys/IVs/plaintext.');
+
